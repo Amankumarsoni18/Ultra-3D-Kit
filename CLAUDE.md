@@ -1,0 +1,2 @@
+# Creative engineering rules
+Inspect existing components before editing. Use React, Vite, Tailwind, Three.js, R3F, Drei, GSAP and Motion. Prefer accessible, responsive interfaces and adaptive rendering. Respect reduced motion. Use official registries for Aceternity, Magic UI, Skiper, React Bits, 21st.dev and shadcn; verify licenses and compatibility before importing. Do not claim uninstalled components exist. Run production build and fix errors. Never commit secrets.
