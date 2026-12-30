@@ -3,3 +3,15 @@ dist/
 .env
 .env.*
 !.env.example
+
+# Local backups
+backup-*/
+*.bak
+*.local
+
+# Environment and build files
+.env
+.env.*
+!.env.example
+node_modules/
+dist/
